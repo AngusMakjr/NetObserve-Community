@@ -1,0 +1,15 @@
+{
+  "targets": [
+    {
+      "name": "Local web TCP",
+      "type": "tcp",
+      "host": "127.0.0.1",
+      "port": 8000
+    },
+    {
+      "name": "Local HTTP service",
+      "type": "http",
+      "url": "http://127.0.0.1:8000/"
+    }
+  ]
+}
